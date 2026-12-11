@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "ELECTRO-HOBBY-3D",
+  "name": "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID",
+  "version": "0.1.4",
+  "role": "ui",
+  "stack": "Kotlin / Jetpack Compose",
+  "technologies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "API of GitHub Actions Monitor",
+    "Android Keystore"
+  ],
+  "deployment_target": "mobile",
+  "maturity": "scaffolding",
+  "evidence": "host-test",
+  "hardware_bound": false,
+  "family": "Tools",
+  "parent": "TOOLS-GITHUB-ACTIONS-MONITOR",
+  "build": "./gradlew testDebugUnitTest lintDebug",
+  "notes": "Preliminary v0.1.4: the native Android client of GitHub Actions Monitor. It reads the routes of a monitor in network mode with its access token (and, in the team mode, the session of a person), both kept sealed in the Android Keystore, and can also reach a monitor from outside the home network (a private network, a tunnel or an open port with TLS, off until turned on) and shows the summary, the alerts, the repositories and the proposals of its AI, read only (the monitor accepts approval only on its own computer). The client is tested on the JVM against answers recorded from a demo monitor and against running demo monitors, and the screens are pictured in an emulator. The release APK is built by a manual GitHub Actions workflow and signed by the maintainer; the app has not been run on a phone yet.",
+  "native_version": {
+    "file": "VERSION",
+    "pattern": "^(\\d+\\.\\d+\\.\\d+)"
+  }
+}

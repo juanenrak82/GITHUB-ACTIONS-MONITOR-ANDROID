@@ -1,0 +1,436 @@
+{
+  "repo": "MONITOR-ANDROID",
+  "ecosystem": "eh3d",
+  "svg": "en",
+  "cards": [
+    {
+      "name": "app/",
+      "span": 3,
+      "accent": "a",
+      "sub": {
+        "en": "the Android app",
+        "es": "la app Android",
+        "de": "die Android-App",
+        "fr": "l'application Android",
+        "it": "l'app Android",
+        "ja": "Android アプリ",
+        "zh": "Android 应用",
+        "pt": "a aplicação Android"
+      },
+      "rows": [
+        {
+          "name": "build.gradle.kts  proguard-rules.pro",
+          "desc": {
+            "en": "the build and the shrinking rules",
+            "es": "la compilación y las reglas de reducción",
+            "de": "der Build und die Verkleinerungsregeln",
+            "fr": "la compilation et les règles de réduction",
+            "it": "la compilazione e le regole di riduzione",
+            "ja": "ビルドと縮小ルール",
+            "zh": "构建和压缩规则",
+            "pt": "a compilação e as regras de redução"
+          },
+          "tree_name": "build.gradle.kts proguard-rules.pro"
+        },
+        {
+          "name": "src/main/AndroidManifest.xml",
+          "desc": {
+            "en": "permissions, activity, ghamon:// link",
+            "es": "permisos, actividad, enlace ghamon://",
+            "de": "Berechtigungen, Aktivität, Link ghamon://",
+            "fr": "permissions, activité, lien ghamon://",
+            "it": "permessi, activity, link ghamon://",
+            "ja": "権限、アクティビティ、ghamon:// リンク",
+            "zh": "权限、活动、ghamon:// 链接",
+            "pt": "permissões, atividade, ligação ghamon://"
+          },
+          "tree_name": "src/main/AndroidManifest.xml"
+        },
+        {
+          "name": "src/main/assets/app_config.json",
+          "desc": {
+            "en": "paths, timeouts, size limit, push rule",
+            "es": "rutas, tiempos, tamaño máximo, regla push",
+            "de": "Pfade, Zeitlimits, Größenlimit, Push-Regel",
+            "fr": "chemins, délais, taille maximale, règle push",
+            "it": "percorsi, timeout, limite, regola push",
+            "ja": "パス、タイムアウト、サイズ上限、プッシュ規則",
+            "zh": "路径、超时、大小上限、推送规则",
+            "pt": "caminhos, tempos limite, tamanho, regra push"
+          },
+          "tree_name": "src/main/assets/app_config.json"
+        },
+        {
+          "name": "src/main/res/",
+          "desc": {
+            "en": "the texts in eight languages, icons and themes",
+            "es": "los textos en ocho idiomas, iconos y temas",
+            "de": "die Texte in acht Sprachen, Symbole und Themes",
+            "fr": "les textes en huit langues, icônes et thèmes",
+            "it": "i testi in otto lingue, icone e temi",
+            "ja": "8 言語のテキスト、アイコン、テーマ",
+            "zh": "八种语言的文本、图标和主题",
+            "pt": "os textos em oito idiomas, ícones e temas"
+          },
+          "tree_name": "src/main/res/"
+        },
+        {
+          "name": "src/main/java/es/electrohobby3d/ghamonitor/core/",
+          "desc": {
+            "en": "rules tested on the JVM",
+            "es": "reglas probadas en la JVM",
+            "de": "auf der JVM getestete Regeln",
+            "fr": "règles testées sur la JVM",
+            "it": "regole testate sulla JVM",
+            "ja": "JVM でテスト済みのルール",
+            "zh": "在 JVM 上测试的规则",
+            "pt": "regras testadas na JVM"
+          },
+          "tree_name": "src/main/java/es/electrohobby3d/ghamonitor/core/"
+        },
+        {
+          "name": "src/main/java/es/electrohobby3d/ghamonitor/",
+          "desc": {
+            "en": "screens, view model, theme, Keystore",
+            "es": "pantallas, view model, tema, Keystore",
+            "de": "Bildschirme, View-Model, Theme, Keystore",
+            "fr": "écrans, view model, thème, Keystore",
+            "it": "schermate, view model, tema, Keystore",
+            "ja": "画面、ViewModel、テーマ、Keystore",
+            "zh": "界面、视图模型、主题、Keystore",
+            "pt": "ecrãs, view model, tema, Keystore"
+          },
+          "tree_name": "src/main/java/es/electrohobby3d/ghamonitor/"
+        },
+        {
+          "name": "src/test/java/es/electrohobby3d/ghamonitor/core/",
+          "desc": {
+            "en": "the unit tests on the JVM",
+            "es": "las pruebas unitarias en la JVM",
+            "de": "die Unit-Tests auf der JVM",
+            "fr": "les tests unitaires sur la JVM",
+            "it": "i test unitari sulla JVM",
+            "ja": "JVM 上のユニットテスト",
+            "zh": "JVM 上的单元测试",
+            "pt": "os testes unitários na JVM"
+          },
+          "tree_name": "src/test/java/es/electrohobby3d/ghamonitor/core/"
+        },
+        {
+          "name": "src/test/resources/contract/",
+          "desc": {
+            "en": "answers recorded from a demo monitor",
+            "es": "respuestas grabadas de un monitor de demo",
+            "de": "aufgezeichnete Antworten eines Demo-Monitors",
+            "fr": "réponses enregistrées d'un moniteur de démo",
+            "it": "risposte registrate da un monitor demo",
+            "ja": "デモモニターから記録した応答",
+            "zh": "从演示监视器录制的响应",
+            "pt": "respostas gravadas de um monitor de demo"
+          },
+          "tree_name": "src/test/resources/contract/"
+        },
+        {
+          "name": "src/androidTest/",
+          "desc": {
+            "en": "the screenshots in an emulator",
+            "es": "las capturas en un emulador",
+            "de": "die Bildschirmfotos im Emulator",
+            "fr": "les captures dans un émulateur",
+            "it": "le immagini in un emulatore",
+            "ja": "エミュレーターでのスクリーンショット",
+            "zh": "模拟器中的截图",
+            "pt": "as capturas num emulador"
+          },
+          "tree_name": "src/androidTest/"
+        }
+      ]
+    },
+    {
+      "name": "tools/",
+      "span": 3,
+      "accent": "b",
+      "sub": {
+        "en": "checks that need no Gradle",
+        "es": "comprobaciones que no necesitan Gradle",
+        "de": "Prüfungen ohne Gradle",
+        "fr": "contrôles sans Gradle",
+        "it": "controlli senza Gradle",
+        "ja": "Gradle 不要のチェック",
+        "zh": "无需 Gradle 的检查",
+        "pt": "verificações sem Gradle"
+      },
+      "rows": [
+        {
+          "name": "ci_validate.py",
+          "desc": {
+            "en": "manifest, versions, README parity",
+            "es": "manifiesto, versiones, paridad de README",
+            "de": "Manifest, Versionen, README-Parität",
+            "fr": "manifeste, versions, parité des README",
+            "it": "manifesto, versioni, parità dei README",
+            "ja": "マニフェスト、バージョン、README の整合",
+            "zh": "清单、版本、README 一致性",
+            "pt": "manifesto, versões, paridade dos README"
+          },
+          "tree_name": "ci_validate.py"
+        },
+        {
+          "name": "check_app.py",
+          "desc": {
+            "en": "languages, resources, config and secrets of the app",
+            "es": "idiomas, recursos, configuración y secretos de la app",
+            "de": "Sprachen, Ressourcen, Konfiguration und Geheimnisse der App",
+            "fr": "langues, ressources, configuration et secrets de l'application",
+            "it": "lingue, risorse, configurazione e segreti dell'app",
+            "ja": "アプリの言語、リソース、設定、機密",
+            "zh": "应用的语言、资源、配置和机密",
+            "pt": "idiomas, recursos, configuração e segredos da aplicação"
+          },
+          "tree_name": "check_app.py"
+        },
+        {
+          "name": "make_architecture.py  make_structure.py",
+          "desc": {
+            "en": "draw the two pictures of the README",
+            "es": "dibujan las dos imágenes del README",
+            "de": "zeichnen die beiden Bilder des README",
+            "fr": "dessinent les deux images du README",
+            "it": "disegnano le due immagini del README",
+            "ja": "README の 2 つの図を描く",
+            "zh": "绘制 README 的两张图",
+            "pt": "desenham as duas imagens do README"
+          },
+          "tree_name": "make_architecture.py make_structure.py"
+        },
+        {
+          "name": "contract/",
+          "desc": {
+            "en": "demo monitors and recording of answers",
+            "es": "monitores de demo y grabación de respuestas",
+            "de": "Demo-Monitore und Aufzeichnung der Antworten",
+            "fr": "moniteurs de démo et enregistrement",
+            "it": "monitor demo e registrazione risposte",
+            "ja": "デモモニターと応答の記録",
+            "zh": "演示监视器与响应录制",
+            "pt": "monitores de demo e gravação"
+          },
+          "tree_name": "contract/"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Other folders and the files at the root",
+        "es": "Otras carpetas y los archivos de la raíz",
+        "de": "Weitere Ordner und die Dateien im Wurzelverzeichnis",
+        "fr": "Autres dossiers et fichiers à la racine",
+        "it": "Altre cartelle e i file nella radice",
+        "ja": "その他のフォルダーとルートのファイル",
+        "zh": "其他文件夹和根目录文件",
+        "pt": "Outras pastas e os ficheiros da raiz"
+      },
+      "kind": "group",
+      "span": 3,
+      "accent": "a",
+      "rows": [
+        {
+          "name": "docs/",
+          "desc": {
+            "en": "the sources of the two pictures",
+            "es": "las fuentes de las dos imágenes",
+            "de": "die Quellen der beiden Bilder",
+            "fr": "les sources des deux images",
+            "it": "le sorgenti delle due immagini",
+            "ja": "2 つの図の元データ",
+            "zh": "两张图的数据源",
+            "pt": "as fontes das duas imagens"
+          },
+          "tree_name": "docs/"
+        },
+        {
+          "name": "gradle/",
+          "desc": {
+            "en": "the files of the Gradle wrapper",
+            "es": "los archivos del wrapper de Gradle",
+            "de": "die Dateien des Gradle-Wrappers",
+            "fr": "les fichiers du wrapper Gradle",
+            "it": "i file del wrapper Gradle",
+            "ja": "Gradle ラッパーのファイル",
+            "zh": "Gradle 包装器文件",
+            "pt": "os ficheiros do wrapper do Gradle"
+          },
+          "tree_name": "gradle/"
+        },
+        {
+          "name": "gradlew",
+          "desc": {
+            "en": "the Gradle wrapper",
+            "es": "el wrapper de Gradle",
+            "de": "der Gradle-Wrapper",
+            "fr": "le wrapper Gradle",
+            "it": "il wrapper Gradle",
+            "ja": "Gradle ラッパー",
+            "zh": "Gradle 包装器",
+            "pt": "o wrapper do Gradle"
+          },
+          "tree_name": "gradlew"
+        },
+        {
+          "name": "gradlew.bat",
+          "desc": {
+            "en": "the Gradle wrapper",
+            "es": "el wrapper de Gradle",
+            "de": "der Gradle-Wrapper",
+            "fr": "le wrapper Gradle",
+            "it": "il wrapper Gradle",
+            "ja": "Gradle ラッパー",
+            "zh": "Gradle 包装器",
+            "pt": "o wrapper do Gradle"
+          },
+          "tree_name": "gradlew.bat"
+        },
+        {
+          "name": "build.gradle.kts",
+          "desc": {
+            "en": "the plugins and the name of the build",
+            "es": "los plugins y el nombre de la compilación",
+            "de": "die Plugins und der Name des Builds",
+            "fr": "les plugins et le nom du build",
+            "it": "i plugin e il nome della build",
+            "ja": "プラグインとビルド名",
+            "zh": "插件和构建名称",
+            "pt": "os plugins e o nome da compilação"
+          },
+          "tree_name": "build.gradle.kts"
+        },
+        {
+          "name": "settings.gradle.kts",
+          "desc": {
+            "en": "the plugins and the name of the build",
+            "es": "los plugins y el nombre de la compilación",
+            "de": "die Plugins und der Name des Builds",
+            "fr": "les plugins et le nom du build",
+            "it": "i plugin e il nome della build",
+            "ja": "プラグインとビルド名",
+            "zh": "插件和构建名称",
+            "pt": "os plugins e o nome da compilação"
+          },
+          "tree_name": "settings.gradle.kts"
+        },
+        {
+          "name": "gradle.properties",
+          "desc": {
+            "en": "the memory of the build",
+            "es": "la memoria de la compilación",
+            "de": "der Speicher des Builds",
+            "fr": "la mémoire du build",
+            "it": "la memoria della build",
+            "ja": "ビルドのメモリ設定",
+            "zh": "构建的内存设置",
+            "pt": "a memória da compilação"
+          },
+          "tree_name": "gradle.properties"
+        },
+        {
+          "name": "images/",
+          "desc": {
+            "en": "banner and the two pictures",
+            "es": "banner y las dos imágenes",
+            "de": "Banner und die beiden Bilder",
+            "fr": "bannière et les deux images",
+            "it": "banner e le due immagini",
+            "ja": "バナーと 2 つの図",
+            "zh": "横幅图和两张图片",
+            "pt": "banner e as duas imagens"
+          },
+          "tree_name": "images/"
+        },
+        {
+          "name": ".github/",
+          "desc": {
+            "en": "CI workflows and templates",
+            "es": "flujos de CI y plantillas",
+            "de": "CI-Workflows und Vorlagen",
+            "fr": "workflows de CI et modèles",
+            "it": "workflow di CI e modelli",
+            "ja": "CI ワークフローとテンプレート",
+            "zh": "CI 工作流和模板",
+            "pt": "fluxos de CI e modelos"
+          },
+          "tree_name": ".github/"
+        },
+        {
+          "name": "VERSION",
+          "desc": {
+            "en": "the version of the repository",
+            "es": "la versión del repositorio",
+            "de": "die Version des Repositorys",
+            "fr": "la version du dépôt",
+            "it": "la versione del repository",
+            "ja": "リポジトリのバージョン",
+            "zh": "仓库的版本",
+            "pt": "a versão do repositório"
+          },
+          "tree_name": "VERSION"
+        },
+        {
+          "name": "electro-hobby-3d.project.json",
+          "desc": {
+            "en": "the manifest of the project",
+            "es": "el manifiesto del proyecto",
+            "de": "das Manifest des Projekts",
+            "fr": "le manifeste du projet",
+            "it": "il manifesto del progetto",
+            "ja": "プロジェクトのマニフェスト",
+            "zh": "项目清单",
+            "pt": "o manifesto do projeto"
+          },
+          "tree_name": "electro-hobby-3d.project.json"
+        },
+        {
+          "name": "CHANGELOG.md",
+          "desc": {
+            "en": "what changed in each version",
+            "es": "qué cambió en cada versión",
+            "de": "was sich in jeder Version geändert hat",
+            "fr": "ce qui a changé dans chaque version",
+            "it": "cosa è cambiato in ogni versione",
+            "ja": "各バージョンの変更点",
+            "zh": "每个版本的变更",
+            "pt": "o que mudou em cada versão"
+          },
+          "tree_name": "CHANGELOG.md"
+        },
+        {
+          "name": "SECURITY.md  SUPPORT.md",
+          "desc": {
+            "en": "how to report a vulnerability and where to ask",
+            "es": "cómo informar de una vulnerabilidad y dónde preguntar",
+            "de": "Schwachstellen melden und Fragen stellen",
+            "fr": "signaler une vulnérabilité et poser des questions",
+            "it": "come segnalare una vulnerabilità e dove chiedere",
+            "ja": "脆弱性の報告方法と問い合わせ先",
+            "zh": "如何报告漏洞及在哪里提问",
+            "pt": "como comunicar uma vulnerabilidade e onde perguntar"
+          },
+          "tree_name": "SECURITY.md SUPPORT.md"
+        },
+        {
+          "name": "CONTRIBUTING.md  LICENSE",
+          "desc": {
+            "en": "how to contribute, the code of conduct and the licence",
+            "es": "cómo contribuir, el código de conducta y la licencia",
+            "de": "Mitwirken, Verhaltenskodex und Lizenz",
+            "fr": "contribuer, code de conduite et licence",
+            "it": "come contribuire, codice di condotta e licenza",
+            "ja": "貢献方法、行動規範、ライセンス",
+            "zh": "参与贡献、行为准则和许可证",
+            "pt": "como contribuir, o código de conduta e a licença"
+          },
+          "tree_name": "CONTRIBUTING.md CODE_OF_CONDUCT.md LICENSE"
+        }
+      ]
+    }
+  ]
+}

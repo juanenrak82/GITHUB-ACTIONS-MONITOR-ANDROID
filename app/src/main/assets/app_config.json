@@ -1,0 +1,73 @@
+{
+  "api": {
+    "connect_timeout_ms": 8000,
+    "read_timeout_ms": 15000,
+    "max_response_bytes": 4000000,
+    "home_attempts": 2,
+    "home_backoff_ms": 600,
+    "slow_after_ms": 4000
+  },
+  "endpoints": {
+    "auth_me": "/api/auth/me",
+    "login": "/api/auth/login",
+    "logout": "/api/auth/logout",
+    "health": "/api/health",
+    "accounts": "/api/accounts",
+    "alerts": "/api/alerts",
+    "team_health": "/api/team/health",
+    "proposals": "/api/ai/actions",
+    "lessons": "/api/ai/lessons",
+    "pair_redeem": "/api/pair/redeem"
+  },
+  "push": {
+    "enabled_by_default": false,
+    "only_level": "critical",
+    "max_title_chars": 100,
+    "remember_alert_ids": 100,
+    "channel_id": "critical_alerts"
+  },
+  "lessons": {
+    "enabled_by_default": false,
+    "max_shown": 40
+  },
+  "remote": {
+    "enabled_by_default": false,
+    "max_profiles": 8,
+    "connect_timeout_ms": 10000,
+    "read_timeout_ms": 20000,
+    "home_probe_connect_ms": 1500,
+    "attempts": 3,
+    "backoff_ms": 800,
+    "skip_after_failure_ms": 60000,
+    "relay_enabled_by_default": false
+  },
+  "pair": {
+    "code_length": 12,
+    "alphabet": "ABCDEFGHJKLMNPQRSTUVWXYZ23456789",
+    "connect_timeout_ms": 8000,
+    "read_timeout_ms": 15000
+  },
+  "cache": {
+    "enabled_by_default": true,
+    "max_entries": 12,
+    "max_age_hours": 168,
+    "max_body_kb": 512
+  },
+  "call_log": {
+    "max_entries": 20
+  },
+  "update": {
+    "repository": "juanenrak82/GITHUB-ACTIONS-MONITOR-ANDROID",
+    "asset_name": "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID-release.apk",
+    "check_on_start_default": false,
+    "allow_prerelease": true,
+    "max_apk_mb": 60,
+    "connect_timeout_ms": 10000,
+    "read_timeout_ms": 30000,
+    "allowed_hosts": ["api.github.com", "github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com"]
+  },
+  "deep_link": {
+    "scheme": "ghamon",
+    "host": "proposal"
+  }
+}

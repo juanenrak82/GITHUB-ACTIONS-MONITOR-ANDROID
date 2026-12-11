@@ -1,0 +1,86 @@
+{
+ "request": "GET /api/ai/lessons",
+ "status": 200,
+ "body": {
+  "schema": 1,
+  "enabled": true,
+  "allow_write": false,
+  "categories": [],
+  "apply_now": [],
+  "library": [
+   {
+    "id": "built-in-dependencies",
+    "category": "dependencies",
+    "what": "A package could not be installed or imported.",
+    "why": "",
+    "do": "Declare the dependency, update the lock file and install from a clean folder.",
+    "guard": "Install from the lock file in a clean environment before the push.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-derived_files",
+    "category": "derived_files",
+    "what": "A generated file did not match its source.",
+    "why": "",
+    "do": "Run the generators in their usual order and commit the result with the change.",
+    "guard": "Run the generators in check mode before the push.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-flaky_network",
+    "category": "flaky_network",
+    "what": "The run failed on a download, a timeout or the runner, not on the code.",
+    "why": "",
+    "do": "Re-run the failed jobs once; if it repeats, read the log as a real failure.",
+    "guard": "Retry only the step that downloads, with a limit.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-linter",
+    "category": "linter",
+    "what": "A linter or a formatter rejected the change.",
+    "why": "",
+    "do": "Run the exact linter of the CI, with the same rules, and format the files.",
+    "guard": "Run the linter of the CI before the push.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-other",
+    "category": "other",
+    "what": "The workflow failed for a reason this book does not know yet.",
+    "why": "",
+    "do": "Read the first failing step of the log and write a lesson for it.",
+    "guard": "Add a rule for it to lessons_rules.json.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-permissions",
+    "category": "permissions",
+    "what": "A step was refused for lack of permission.",
+    "why": "",
+    "do": "Give the job the smallest permission the step needs, not the whole workflow.",
+    "guard": "Review the permissions block when a workflow starts to write.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-quota",
+    "category": "quota",
+    "what": "A call was refused because the allowance of an API ran out.",
+    "why": "",
+    "do": "Wait for the reset, read less often and do not retry in a loop.",
+    "guard": "Count the calls of a script before it runs and stop below the reserve.",
+    "source": "built-in"
+   },
+   {
+    "id": "built-in-secret_config",
+    "category": "secret_config",
+    "what": "A secret or a setting was missing or rejected.",
+    "why": "",
+    "do": "Check where the value is set and renew it; never print it in the log.",
+    "guard": "Fail early with a clear message when a required variable is empty.",
+    "source": "built-in"
+   }
+  ],
+  "updated": 1796178505
+ }
+}

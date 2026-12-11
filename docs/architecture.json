@@ -1,0 +1,163 @@
+{
+  "repo": "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID",
+  "ecosystem": "eh3d",
+  "tagline": "The monitor in your pocket: read it from anywhere you let it.",
+  "description": "The Android app reads a GitHub Actions Monitor in network mode with its access token and, in team mode, the session of a person, both sealed by the Android Keystore; it shows the summary, alerts, repositories and the proposals of its AI read only, and opens ghamon links. It sends no push notifications.",
+  "columns": [
+    "WHO USES IT",
+    "THIS APP",
+    "WHAT IT TALKS TO"
+  ],
+  "nodes": [
+    {
+      "id": "person",
+      "column": 0,
+      "level": "external",
+      "title": "A person on call",
+      "lines": [
+        "watches the state of",
+        "the repositories"
+      ]
+    },
+    {
+      "id": "link",
+      "column": 0,
+      "level": "external",
+      "title": "A link or a tap",
+      "lines": [
+        "ghamon://proposal/<id>",
+        "opens one proposal only"
+      ]
+    },
+    {
+      "id": "ui",
+      "column": 1,
+      "level": "untested",
+      "title": "Screens",
+      "lines": [
+        "summary, alerts, repos,",
+        "proposals, settings",
+        [
+          "emulator only, no phone",
+          "warn"
+        ]
+      ],
+      "code": [
+        "app/src/main/java/es/electrohobby3d/ghamonitor/Screens.kt",
+        "app/src/main/java/es/electrohobby3d/ghamonitor/ProposalScreens.kt",
+        "app/src/main/java/es/electrohobby3d/ghamonitor/SettingsScreen.kt"
+      ]
+    },
+    {
+      "id": "rules",
+      "column": 1,
+      "level": "tested",
+      "title": "Rules",
+      "lines": [
+        "summary by parts, links,",
+        "which words are serious"
+      ],
+      "code": [
+        "app/src/main/java/es/electrohobby3d/ghamonitor/core/Summary.kt",
+        "app/src/main/java/es/electrohobby3d/ghamonitor/core/DeepLink.kt",
+        "app/src/main/java/es/electrohobby3d/ghamonitor/core/Models.kt"
+      ]
+    },
+    {
+      "id": "api",
+      "column": 1,
+      "level": "tested",
+      "title": "Monitor client",
+      "lines": [
+        "access token, sign in,",
+        "the real routes"
+      ],
+      "code": [
+        "app/src/main/java/es/electrohobby3d/ghamonitor/core/MonitorApi.kt",
+        "app/src/main/assets/app_config.json"
+      ]
+    },
+    {
+      "id": "vault",
+      "column": 1,
+      "level": "tested",
+      "title": "Settings",
+      "lines": [
+        "address checked, tokens",
+        "sealed by a Keystore key"
+      ],
+      "code": [
+        "app/src/main/java/es/electrohobby3d/ghamonitor/core/Settings.kt",
+        "app/src/main/java/es/electrohobby3d/ghamonitor/AndroidStorage.kt"
+      ]
+    },
+    {
+      "id": "monitor",
+      "column": 2,
+      "level": "external",
+      "title": "GitHub Actions Monitor",
+      "lines": [
+        "network mode, read",
+        "routes and sign in"
+      ]
+    },
+    {
+      "id": "android",
+      "column": 2,
+      "level": "external",
+      "title": "Android",
+      "lines": [
+        "Keystore and",
+        "the link filter"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "person",
+      "to": "ui",
+      "label": "uses",
+      "level": "untested"
+    },
+    {
+      "from": "link",
+      "to": "ui",
+      "label": "opens",
+      "level": "untested"
+    },
+    {
+      "from": "ui",
+      "to": "rules",
+      "level": "tested"
+    },
+    {
+      "from": "ui",
+      "to": "api",
+      "level": "tested"
+    },
+    {
+      "from": "api",
+      "to": "vault",
+      "level": "tested"
+    },
+    {
+      "from": "api",
+      "to": "monitor",
+      "label": "HTTP(S) + token",
+      "level": "tested"
+    },
+    {
+      "from": "vault",
+      "to": "android",
+      "label": "seals",
+      "level": "config"
+    }
+  ],
+  "legend": {
+    "tested": "tested on the JVM and against demo monitors in CI",
+    "untested": "pictured in an emulator, not run on a phone",
+    "config": "needs a phone",
+    "external": "outside this repository"
+  },
+  "footer": "Nothing here has been run on a phone or against a monitor in daily use."
+}
